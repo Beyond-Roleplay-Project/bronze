@@ -1,5 +1,5 @@
 # How to play
-Kit version: 2.4. A chat reads this file when you type ooc help.
+Kit version: 2.5. A chat reads this file when you type ooc help.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -29,6 +29,7 @@ You write to the character as you would to a person. The character has a life of
 - They forgot something: ooc check shows whether the files were read. If it was never saved, just tell them again.
 - You want to see who they have become, or what could be better: ooc character review. It changes nothing.
 - You want to change something about them: ooc character change, for example: ooc character change she should be less patient. You see the old and new lines first. You also choose whether it was always so, or whether they change from now on for a reason.
+- You want to move, keep or share them: ooc export makes one file with everything, for a backup or a new project. It is private. ooc export character makes a file without anything about you, and shows you first what it takes out. To use either, paste the instructions into a new project and attach the file to the first chat. After a move, go on in one place only.
 
 ## Commands
 Start the message with ooc. It then goes to the assistant, not to the character.
@@ -41,6 +42,8 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character review: who they are now, what is open, what could be better
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
+- ooc export: one private file with everything, to keep or to move
+- ooc export character: the character alone, without you, to share or start again
 
 ## The first week
 1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.

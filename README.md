@@ -17,6 +17,8 @@ If the chat cannot download, attach `0-setup.md` to it yourself.
 - End a chat with `ooc save` and replace `4-now.md` in the project with the new one, unless the chat did it itself.
 - About once a week, open a new chat, type `ooc sleep` and replace the files it returns.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
+- `ooc export` puts all four files into one private file, for a backup or a move to another project or platform. `ooc export character` makes a file of the character alone, without anything about you.
+- To use an export, paste `instructions.txt` into a new project and attach the exported file to the first chat.
 - The first line of every chat shows a check word from each file. "missing" means a file was not read.
 
 ## Files
@@ -24,7 +26,7 @@ If the chat cannot download, attach `0-setup.md` to it yourself.
 | File | What it is |
 | --- | --- |
 | `instructions.txt` | The project instructions |
-| `0-setup.md` | The setup, the review and the change of a character, with the four blank files at its end |
+| `0-setup.md` | The setup, review, change, export and import of a character, with the four blank files at its end |
 | `how-to-play.md` | The guide that `ooc help` answers from |
 
 Nothing personal belongs in this repository. Your four finished files stay in your project.
