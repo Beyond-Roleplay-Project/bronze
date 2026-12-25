@@ -1,5 +1,5 @@
 # How to play
-Kit version: 2.7. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: One 0.7.1. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -56,6 +56,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Answer in the language of our chat, with the character's name and examples from the files. At most about 20 short lines.
 - Without a question: where we are (saves, Inbox, open lines), what to do next, the rhythm, the commands, three ideas to write.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, and do not build an idea on them. The user should find out in the chat.
+- The first line of the project instructions names their kit version. If it is older than the version of this file, or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 End of how-to-play.md. Check word: compass

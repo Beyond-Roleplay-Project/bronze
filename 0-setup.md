@@ -1,5 +1,5 @@
 # 0-setup.md
-Kit version: 2.7. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, it stays there for the commands, and normal chats ignore it.
+Kit version: One 0.7.1. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, it stays there for the commands, and normal chats ignore it.
 
 ## Ground rules
 1. Work out of character until you are done. One step or question per message; ask the parts of a step together, and say where we are, for example "step 3 of 6".
@@ -85,7 +85,7 @@ Both kinds:
 Full copy:
 1. Write the four files between these lines, each word for word with all rules and its last line, nothing shortened:
     # Character export, full
-    Kit 2.7 | Name: <name> | Exported: <date> | Save: <number> | Check words: <the four, in order>
+    Kit One 0.7.1 | Name: <name> | Exported: <date> | Save: <number> | Check words: <the four, in order>
     Private: this file holds facts about the user. To go on, paste the instructions into a new project and attach this file to the first chat.
     ===== 1-character.md =====
     ===== 2-user.md =====
@@ -101,7 +101,7 @@ Character alone:
 3. Show me those lines, numbered, each with a neutral version that keeps what it says about the character, or "remove". Say how many other lines stay as they are. Wait for my yes. Never use or mention the lines under Not said yet.
 4. Then write the file:
     # Character export, character only
-    Kit 2.7 | Name: <name> | Exported: <date> | Check word: <the one of 1-character.md>
+    Kit One 0.7.1 | Name: <name> | Exported: <date> | Check word: <the one of 1-character.md>
     Holds nothing about the person who played. To start, paste the instructions into a new project and attach this file to the first chat.
     ===== 1-character.md =====
     ===== grown =====
@@ -175,6 +175,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Answer in the language of our chat, with the character's name and examples from the files. At most about 20 short lines.
 - Without a question: where we are (saves, Inbox, open lines), what to do next, the rhythm, the commands, three ideas to write.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, and do not build an idea on them. The user should find out in the chat.
+- The first line of the project instructions names their kit version. If it is older than the version of this file, or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 ## Blank files

@@ -1,4 +1,6 @@
-# Character kit
+# Character kit: One
+
+Version 0.7.1. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
 
@@ -29,6 +31,7 @@ A chat with one character, run as a project in ChatGPT, Claude or Grok. The char
 | --- | --- |
 | `instructions.txt` | The project instructions |
 | `0-setup.md` | The setup, review, change, export and import of a character, with the four blank files at its end |
+| `CHANGELOG.md` | What changed in each version, and whether to paste the instructions again |
 | `how-to-play.md` | The guide that `ooc help` answers from |
 
 Nothing personal belongs in this repository. Your four finished files stay in your project.
