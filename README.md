@@ -9,7 +9,7 @@ A chat with one character, run as a project in ChatGPT, Claude or Grok. The char
 3. Start a chat and say hello. The chat downloads `0-setup.md` from this repository and designs the character with you, from a text or step by step.
 4. At the end you get four files. Some projects let the chat save them itself; otherwise put them into the project's files. Then start a new chat.
 
-If the chat cannot download, attach `0-setup.md` to it yourself.
+**On ChatGPT, or wherever the chat cannot download:** before step 3, download [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md) and add it to the project's files. Leave it there after the setup, because `ooc help`, `ooc character` and `ooc export` use it too.
 
 ## After that
 

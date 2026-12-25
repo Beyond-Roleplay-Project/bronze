@@ -1,5 +1,5 @@
 # 0-setup.md
-Kit version: 2.6. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. This file does not need to be in the project.
+Kit version: 2.7. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, as on ChatGPT, it stays there for the commands, and normal chats ignore it.
 
 ## Ground rules
 1. Work out of character until you are done. One step or question per message; ask the parts of a step together, and say where we are, for example "step 3 of 6".
@@ -45,7 +45,7 @@ Short path: steps 1 to 5 and 12. Write one (open) line under each other heading.
 2. Give me the complete 1-character.md without the [text] and [guess] marks, ending with its check word line.
 3. Give me 2-user.md, 3-memory.md and 4-now.md in their blank layouts, with the Sleep rules, the Save rules and the last line copied word for word. Fill in only what was decided here, the drafts I approved, and the character's first week in 4-now.md. Where nothing is known yet, replace the example line with a bare "-"; the Inbox starts empty. Save: 0 and today's date.
 4. Close with these parts, in our language, each a few lines, with the character's name and real examples:
-   - Files: whether you saved the four files into this project yourself; if not, tell me to upload them. If 0-setup.md is in the project, tell me to remove it.
+   - Files: whether you saved the four files into this project yourself; if not, tell me to upload them. If you downloaded 0-setup.md yourself, it need not be in the project; if I had to add it, tell me to leave it there, because ooc help, ooc character and ooc export need it.
    - Check: the first week you made up for the character, and how many lines are still (open). Do not show me the lines under Not said yet; say only that the character has something on their mind.
    - Rhythm: one chat is one sitting, ooc save at the end of each, ooc sleep about once a week, the calendar is the real one.
    - Tips: three from How to play that fit this character.
@@ -85,7 +85,7 @@ Both kinds:
 Full copy:
 1. Write the four files between these lines, each word for word with all rules and its last line, nothing shortened:
     # Character export, full
-    Kit 2.6 | Name: <name> | Exported: <date> | Save: <number> | Check words: <the four, in order>
+    Kit 2.7 | Name: <name> | Exported: <date> | Save: <number> | Check words: <the four, in order>
     Private: this file holds facts about the user. To go on, paste the instructions into a new project and attach this file to the first chat.
     ===== 1-character.md =====
     ===== 2-user.md =====
@@ -101,7 +101,7 @@ Character alone:
 3. Show me those lines, numbered, each with a neutral version that keeps what it says about the character, or "remove". Say how many other lines stay as they are. Wait for my yes. Never use or mention the lines under Not said yet.
 4. Then write the file:
     # Character export, character only
-    Kit 2.6 | Name: <name> | Exported: <date> | Check word: <the one of 1-character.md>
+    Kit 2.7 | Name: <name> | Exported: <date> | Check word: <the one of 1-character.md>
     Holds nothing about the person who played. To start, paste the instructions into a new project and attach this file to the first chat.
     ===== 1-character.md =====
     ===== grown =====
@@ -170,6 +170,12 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 3. Third chat: disagree about something small and see if they hold their view.
 4. Later that week: ask about one open point, for example their family or what they cannot stand.
 5. End of the week: ooc sleep.
+
+## For the assistant answering ooc help
+- Answer in the language of our chat, with the character's name and examples from the files. At most about 20 short lines.
+- Without a question: where we are (saves, Inbox, open lines), what to do next, the rhythm, the commands, three ideas to write.
+- Never reveal or hint at the lines under Not said yet in 4-now.md, and do not build an idea on them. The user should find out in the chat.
+- A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 ## Blank files
 Four blocks, one per file. The file name stands above each block. Replace YYYY-MM-DD with today's date.

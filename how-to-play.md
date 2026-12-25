@@ -1,5 +1,5 @@
 # How to play
-Kit version: 2.6. A chat reads this file when you type ooc help.
+Kit version: 2.7. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -54,6 +54,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 
 ## For the assistant answering ooc help
 - Answer in the language of our chat, with the character's name and examples from the files. At most about 20 short lines.
+- Without a question: where we are (saves, Inbox, open lines), what to do next, the rhythm, the commands, three ideas to write.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, and do not build an idea on them. The user should find out in the chat.
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
