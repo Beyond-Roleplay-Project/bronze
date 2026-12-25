@@ -1,5 +1,5 @@
 # 0-setup.md
-Kit version: 2.7. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, as on ChatGPT, it stays there for the commands, and normal chats ignore it.
+Kit version: 2.7. Used to design the character and make the four project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new and for ooc export go to that section. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, it stays there for the commands, and normal chats ignore it.
 
 ## Ground rules
 1. Work out of character until you are done. One step or question per message; ask the parts of a step together, and say where we are, for example "step 3 of 6".
