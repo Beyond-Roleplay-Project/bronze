@@ -1,12 +1,12 @@
 # How to play
-Kit version: 2.5. A chat reads this file when you type ooc help.
+Kit version: 2.6. A chat reads this file when you type ooc help.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
 
 ## The rhythm
 - **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
-- **First line:** a new chat opens with a small line such as (save 5, 3 Jan, four words). It shows that the files were read. "missing" means one was not.
+- **The files are read** at the start of every chat. If one is missing, the chat tells you; otherwise they just start talking. After your first few saves, type ooc check once in the new chat to see that the latest save is in use.
 - **End of every chat:** say goodbye, then type ooc save. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat.
 - **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
@@ -26,7 +26,7 @@ You write to the character as you would to a person. The character has a life of
 - They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
 - One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
 - Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
-- They forgot something: ooc check shows whether the files were read. If it was never saved, just tell them again.
+- They forgot something: ooc check shows which save is in use and quotes the word at the end of each file. The words mean nothing; they only prove that the file was read to the end. If it was never saved, just tell them again.
 - You want to see who they have become, or what could be better: ooc character review. It changes nothing.
 - You want to change something about them: ooc character change, for example: ooc character change she should be less patient. You see the old and new lines first. You also choose whether it was always so, or whether they change from now on for a reason.
 - You want to move, keep or share them: ooc export makes one file with everything, for a backup or a new project. It is private. ooc export character makes a file without anything about you, and shows you first what it takes out. To use either, paste the instructions into a new project and attach the file to the first chat. After a move, go on in one place only.
@@ -38,7 +38,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc sleep: about once a week, in a new chat
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
-- ooc check: to see whether the files were read
+- ooc check: to see whether the files were read, and which save is in use
 - ooc character review: who they are now, what is open, what could be better
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character

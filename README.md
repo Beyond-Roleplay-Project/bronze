@@ -19,7 +19,7 @@ If the chat cannot download, attach `0-setup.md` to it yourself.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
 - `ooc export` puts all four files into one private file, for a backup or a move to another project or platform. `ooc export character` makes a file of the character alone, without anything about you.
 - To use an export, paste `instructions.txt` into a new project and attach the exported file to the first chat.
-- The first line of every chat shows a check word from each file. "missing" means a file was not read.
+- If a file is missing, the chat says so at the start. `ooc check` shows which save is in use.
 
 ## Files
 
