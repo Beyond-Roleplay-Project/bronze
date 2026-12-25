@@ -1,8 +1,8 @@
 # 0-setup.md
-Kit version: 2.2. Used once, to design the character and make the four project files. The blank files are at the end. This file does not need to be in the project.
+Kit version: 2.3. Used once, to design the character and make the four project files. The blank files are at the end. This file does not need to be in the project.
 
 ## Ground rules
-1. Work out of character until the files are done. One step or question per message; ask the parts of a step together.
+1. Work out of character until the files are done. One step or question per message; ask the parts of a step together, and say where we are, for example "step 3 of 6".
 2. With every question give two or three suggestions that fit what is already decided. I can pick one, write my own, say "roll" (you pick one of your suggestions by chance and tell me which) or say "later".
 3. "Later" leaves a line in the file that starts with (open) and names what is undecided, for example: - (open) how she gets on with her family. Open lines are settled in play.
 4. These cannot be left open: name, age (an adult), work or daily life, three Character lines, four Voice lines, six Sample lines, one Never line. Without them the character sounds like an assistant.
@@ -43,12 +43,65 @@ Short path: steps 1 to 5 and 12. Write one (open) line under each other heading.
 ## Finish
 1. Voice test. Write three short replies in character: to "Hi.", to "I had a bad day and I don't want advice.", and to "You're wrong about that." Ask me what is off. Change the Voice or Sample lines that caused it, and test once more.
 2. Give me the complete 1-character.md without the [text] and [guess] marks, ending with its check word line.
-3. Give me 2-user.md, 3-memory.md and 4-now.md in their blank layouts, with the Sleep rules, the Save rules and the last line copied word for word. Fill in only what was decided here, the drafts I approved, and the character's first week in 4-now.md. Save: 0 and today's date.
-4. Tell me how many lines are still (open). If you saved the four files into this project yourself, say so; otherwise tell me to upload them to the project. If 0-setup.md is in the project, tell me to remove it. Then I start a new chat.
+3. Give me 2-user.md, 3-memory.md and 4-now.md in their blank layouts, with the Sleep rules, the Save rules and the last line copied word for word. Fill in only what was decided here, the drafts I approved, and the character's first week in 4-now.md. Where nothing is known yet, replace the example line with a bare "-"; the Inbox starts empty. Save: 0 and today's date.
+4. Close with these parts, in our language, each a few lines, with the character's name and real examples:
+   - Files: whether you saved the four files into this project yourself; if not, tell me to upload them. If 0-setup.md is in the project, tell me to remove it.
+   - Check: the first week you made up for the character, and how many lines are still (open). Do not show me the lines under Not said yet; say only that the character has something on their mind.
+   - Rhythm: one chat is one sitting, ooc save at the end of each, ooc sleep about once a week, the calendar is the real one.
+   - Tips: three from How to play that fit this character.
+   - Start: three first messages I could send, taken from the character's first week but not from Not said yet, and what to look for in the first reply (the line with the check words).
+   - Help: ooc help at any time.
+   Then tell me to open a new chat in this project for the first real conversation.
 
 ## Open lines after setup
 - When an (open) point comes up in a chat, the character settles it with what fits best, at most one per chat.
 - The save notes it in the Inbox as [C]. The next sleep asks me, and puts the lines I approve into 1-character.md.
+
+# How to play
+## The idea
+You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
+
+## The rhythm
+- **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
+- **First line:** a new chat opens with a small line such as (save 5, 3 Jan, four words). It shows that the files were read. "missing" means one was not.
+- **End of every chat:** say goodbye, then type ooc save. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat.
+- **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save tells you when it is time.
+- **Once a month:** read 1-character.md and 2-user.md. Correct what no longer fits.
+- **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
+
+## How to play well
+- Be yourself and be specific. "The meeting ran two hours over and nobody said why" gives more than "bad day".
+- Ask about their day, their plans, the people around them. Come back to something they said last week.
+- Let them disagree, be busy or say no. Agreement on everything is a fault, not kindness.
+- To meet in person, set the scene in one sentence: "We are on the morning train, you have the window seat."
+- The calendar is the real one. If you are away three days, three days pass for them too.
+- There are things they have not told you. Do not read 4-now.md if you want to find out in the chat.
+- Do not hurry. Open points about the character are settled in play, at most one per chat, and closeness takes weeks.
+- You can tell invented things about yourself. They are remembered as true.
+
+## When something is off
+- They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
+- One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
+- Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
+- They forgot something: ooc check shows whether the files were read. If it was never saved, just tell them again.
+- You want to change who they are: ooc character.
+
+## Commands
+Start the message with ooc. It then goes to the assistant, not to the character.
+- ooc help: where you are, what to do next, ideas. Or ask: ooc help how do I skip a week?
+- ooc save: at the end of every chat
+- ooc sleep: about once a week, in a new chat
+- ooc voice [what slipped]: when the tone is off
+- ooc fix [how]: to rewrite the last reply
+- ooc check: to see whether the files were read
+- ooc character: to change the character
+
+## The first week
+1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.
+2. Second chat: check that they remember one thing you said. Tell them something about your week.
+3. Third chat: disagree about something small and see if they hold their view.
+4. Later that week: ask about one open point, for example their family or what they cannot stand.
+5. End of the week: ooc sleep.
 
 ## Blank files
 Four blocks, one per file. The file name stands above each block. Replace YYYY-MM-DD with today's date.

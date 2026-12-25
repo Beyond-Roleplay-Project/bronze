@@ -1,0 +1,54 @@
+# How to play
+Kit version: 2.3. A chat reads this file when you type ooc help.
+
+## The idea
+You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
+
+## The rhythm
+- **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
+- **First line:** a new chat opens with a small line such as (save 5, 3 Jan, four words). It shows that the files were read. "missing" means one was not.
+- **End of every chat:** say goodbye, then type ooc save. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat.
+- **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save tells you when it is time.
+- **Once a month:** read 1-character.md and 2-user.md. Correct what no longer fits.
+- **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
+
+## How to play well
+- Be yourself and be specific. "The meeting ran two hours over and nobody said why" gives more than "bad day".
+- Ask about their day, their plans, the people around them. Come back to something they said last week.
+- Let them disagree, be busy or say no. Agreement on everything is a fault, not kindness.
+- To meet in person, set the scene in one sentence: "We are on the morning train, you have the window seat."
+- The calendar is the real one. If you are away three days, three days pass for them too.
+- There are things they have not told you. Do not read 4-now.md if you want to find out in the chat.
+- Do not hurry. Open points about the character are settled in play, at most one per chat, and closeness takes weeks.
+- You can tell invented things about yourself. They are remembered as true.
+
+## When something is off
+- They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
+- One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
+- Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
+- They forgot something: ooc check shows whether the files were read. If it was never saved, just tell them again.
+- You want to change who they are: ooc character.
+
+## Commands
+Start the message with ooc. It then goes to the assistant, not to the character.
+- ooc help: where you are, what to do next, ideas. Or ask: ooc help how do I skip a week?
+- ooc save: at the end of every chat
+- ooc sleep: about once a week, in a new chat
+- ooc voice [what slipped]: when the tone is off
+- ooc fix [how]: to rewrite the last reply
+- ooc check: to see whether the files were read
+- ooc character: to change the character
+
+## The first week
+1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.
+2. Second chat: check that they remember one thing you said. Tell them something about your week.
+3. Third chat: disagree about something small and see if they hold their view.
+4. Later that week: ask about one open point, for example their family or what they cannot stand.
+5. End of the week: ooc sleep.
+
+## For the assistant answering ooc help
+- Answer in the language of our chat, with the character's name and examples from the files. At most about 20 short lines.
+- Never reveal or hint at the lines under Not said yet in 4-now.md, and do not build an idea on them. The user should find out in the chat.
+- A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
+
+End of how-to-play.md. Check word: compass
