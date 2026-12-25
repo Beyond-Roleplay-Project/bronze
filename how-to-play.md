@@ -1,5 +1,5 @@
 # How to play
-Kit version: 2.3. A chat reads this file when you type ooc help.
+Kit version: 2.4. A chat reads this file when you type ooc help.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -9,7 +9,7 @@ You write to the character as you would to a person. The character has a life of
 - **First line:** a new chat opens with a small line such as (save 5, 3 Jan, four words). It shows that the files were read. "missing" means one was not.
 - **End of every chat:** say goodbye, then type ooc save. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat.
 - **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save tells you when it is time.
-- **Once a month:** read 1-character.md and 2-user.md. Correct what no longer fits.
+- **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
 
 ## How to play well
@@ -27,7 +27,8 @@ You write to the character as you would to a person. The character has a life of
 - One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
 - Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
 - They forgot something: ooc check shows whether the files were read. If it was never saved, just tell them again.
-- You want to change who they are: ooc character.
+- You want to see who they have become, or what could be better: ooc character review. It changes nothing.
+- You want to change something about them: ooc character change, for example: ooc character change she should be less patient. You see the old and new lines first. You also choose whether it was always so, or whether they change from now on for a reason.
 
 ## Commands
 Start the message with ooc. It then goes to the assistant, not to the character.
@@ -37,7 +38,9 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
 - ooc check: to see whether the files were read
-- ooc character: to change the character
+- ooc character review: who they are now, what is open, what could be better
+- ooc character change [what]: to change something about them
+- ooc character new: to start over with a new character
 
 ## The first week
 1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.
