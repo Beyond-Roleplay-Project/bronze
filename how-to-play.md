@@ -1,23 +1,27 @@
 # How to play
-Kit version: One 0.7.1. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.8.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
 
 ## The rhythm
 - **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
-- **The files are read** at the start of every chat. If one is missing, the chat tells you; otherwise they just start talking. After your first few saves, type ooc check once in the new chat to see that the latest save is in use.
+- **The files are read** at the start of every chat. If one is missing, the chat tells you. After your first few saves, type ooc check once in the new chat to see that the latest save is in use.
 - **End of every chat:** say goodbye, then type ooc save. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat.
 - **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
+
+- **Where to start:** a new chat first asks you to choose. You can also answer in your first message, for example "1, hello" or "now, hello", or simply by playing on. Then it does not ask.
+  1. **Go on from the last moment:** the scene continues where you saved it. No time has passed, and the real date does not matter.
+  2. **Start now:** the story moves to the real date and time. The days between have passed for them too, and the old scene is over.
 
 ## How to play well
 - Be yourself and be specific. "The meeting ran two hours over and nobody said why" gives more than "bad day".
 - Ask about their day, their plans, the people around them. Come back to something they said last week.
 - Let them disagree, be busy or say no. Agreement on everything is a fault, not kindness.
 - To meet in person, set the scene in one sentence: "We are on the morning train, you have the window seat."
-- The calendar is the real one. If you are away three days, three days pass for them too.
+- The story has its own calendar. An evening can take you a week of chats, if you go on from the last moment each time. Start now moves it to the real date, or to its next day if the story is already further on.
 - There are things they have not told you. Do not read 4-now.md if you want to find out in the chat.
 - Do not hurry. Open points about the character are settled in play, at most one per chat, and closeness takes weeks.
 - You can tell invented things about yourself. They are remembered as true.

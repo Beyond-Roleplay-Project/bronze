@@ -1,6 +1,6 @@
-# Character kit: One
+# Character kit: Bronze
 
-Version 0.7.1. [What changed](CHANGELOG.md)
+Version 0.8.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
 
@@ -18,6 +18,7 @@ A chat with one character, run as a project in ChatGPT, Claude or Grok. The char
 ## After that
 
 - [How to play](how-to-play.md) explains the rhythm and the commands. In a chat, type `ooc help`.
+- A new chat asks whether to go on from the last saved moment or to start now, on the real date.
 - End a chat with `ooc save` and replace `4-now.md` in the project with the new one, unless the chat did it itself.
 - About once a week, open a new chat, type `ooc sleep` and replace the files it returns.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
