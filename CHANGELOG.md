@@ -10,6 +10,7 @@ The number has three digits.
 
 | Version | Date | What changed | Paste again |
 | --- | --- | --- | --- |
+| 0.9.0 | 2026-12-26 | Time is a setting. The setup asks whether a new chat should ask where to start or always start now, and `ooc time now` or `ooc time ask` changes it later. Without a choice it asks. Start now moves the story to the real date, and the time of day comes from you | Yes |
 | 0.8.0 | 2026-12-26 | A new chat asks where to start: go on from the last saved moment, or start now on the real date. The story keeps its own calendar. The kit is now called Bronze | Yes |
 | 0.7.1 | 2026-12-25 | New version numbers, also in the instructions. `ooc help` says when your instructions are older than the kit. Corrected the note on ChatGPT, which can download the setup after you allow it | Yes |
 | 0.7.0 | 2026-12-25 | The setup file can also be read from the project, for chats that cannot download it | Yes |

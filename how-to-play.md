@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.8.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.9.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -12,9 +12,10 @@ You write to the character as you would to a person. The character has a life of
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
 
-- **Where to start:** a new chat first asks you to choose. You can also answer in your first message, for example "1, hello" or "now, hello", or simply by playing on. Then it does not ask.
+- **Where to start:** a new chat first asks you to choose, unless you set it to always start now. You can also answer in your first message, for example "1, hello" or "now, hello", or simply by playing on. Then it does not ask.
   1. **Go on from the last moment:** the scene continues where you saved it. No time has passed, and the real date does not matter.
-  2. **Start now:** the story moves to the real date and time. The days between have passed for them too, and the old scene is over.
+  2. **Start now:** the story moves to the real date. The days between have passed for them too, and the old scene is over. Say the time of day if it matters, because not every AI knows the hour.
+- **Always now:** type ooc time now, and a new chat starts now without asking. To continue the last scene anyway, say "go on" in your first message. ooc time ask brings the question back.
 
 ## How to play well
 - Be yourself and be specific. "The meeting ran two hours over and nobody said why" gives more than "bad day".
@@ -42,6 +43,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc sleep: about once a week, in a new chat
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
+- ooc time now, ooc time ask: a new chat starts now without asking, or asks first
 - ooc check: to see whether the files were read, and which save is in use
 - ooc character review: who they are now, what is open, what could be better
 - ooc character change [what]: to change something about them
