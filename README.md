@@ -1,8 +1,17 @@
 # Character kit: Bronze
 
-Version 0.12.0. [What changed](CHANGELOG.md)
+Version 0.12.1. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
+
+## What you need
+
+Checked on 27 December 2026. These limits change often, and the setup asks which AI and plan you use.
+
+- **Claude:** Free should work, but its usage limit is tight; Pro for daily play. Sonnet or higher, not Haiku. Tested on Sonnet.
+- **ChatGPT:** Plus is tested, in a short run. Go is expected to work, not tested. Free has too little room once the memory grows.
+- **Grok:** tested in a short run in Expert mode, on an account whose plan was not visible. Plus or higher is expected. Free: unknown.
+- **Gemini and others:** not supported yet.
 
 ## Start
 
