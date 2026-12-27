@@ -1,6 +1,6 @@
 # Character kit: Bronze
 
-Version 0.10.0. [What changed](CHANGELOG.md)
+Version 0.11.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
 
@@ -13,12 +13,13 @@ A chat with one character, run as a project in ChatGPT, Claude or Grok. The char
 
 **On ChatGPT**, the chat may ask to open `raw.githubusercontent.com` in your browser. Allow it for this chat.
 
-**If the download fails anyway**, download [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md), add it to the project's files and say hello again. Leave it there after the setup, because `ooc help`, `ooc character`, `ooc time`, `ooc notes`, `ooc update` and `ooc export` use it too.
+**If the download fails anyway**, download [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md), add it to the project's files and say hello again. Leave it there after the setup, because `ooc help`, `ooc character`, `ooc notes`, `ooc update` and `ooc export` use it too.
 
 ## After that
 
 - [How to play](how-to-play.md) explains the rhythm and the commands. In a chat, type `ooc help`.
-- A new chat asks whether to go on from the last saved moment or to start now, on the real date. The setup lets you choose to always start now instead, and `ooc time now` or `ooc time ask` changes it later.
+- A new chat starts now, on the real date, or at the time you name. To go on from the last moment instead, write on in the old chat, or start the new one with `ooc continue`.
+- If your last save is two or more days old, a new chat says so first, so that you notice a forgotten save.
 - End a chat with `ooc save` and replace `4-now.md` in the project with the new one, unless the chat did it itself.
 - A goodbye reminds you to save, and tells you when a sleep is due.
 - `ooc notes on` keeps running notes in case you forget a save. It works only where the chat can save files into the project itself. `ooc notes off` ends it.
