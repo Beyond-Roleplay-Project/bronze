@@ -1,6 +1,6 @@
 # Character kit: Bronze
 
-Version 0.11.0. [What changed](CHANGELOG.md)
+Version 0.12.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
 
@@ -21,9 +21,10 @@ A chat with one character, run as a project in ChatGPT, Claude or Grok. The char
 - A new chat starts now, on the real date, or at the time you name. To go on from the last moment instead, write on in the old chat, or start the new one with `ooc continue`.
 - If your last save is two or more days old, a new chat says so first, so that you notice a forgotten save.
 - End a chat with `ooc save` and replace `4-now.md` in the project with the new one, unless the chat did it itself.
-- A goodbye reminds you to save, and tells you when a sleep is due.
+- A goodbye reminds you to save. The save tells you when a sleep is due.
 - `ooc notes on` keeps running notes in case you forget a save. It works only where the chat can save files into the project itself. `ooc notes off` ends it.
-- About once a week, open a new chat, type `ooc sleep` and replace the files it returns.
+- About once a week, open a new chat, type `ooc sleep` and replace the files it returns. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.
+- What the character tells you about their own life is kept for good as facts in their file.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
 - `ooc export` puts all four files into one private file, for a backup or a move to another project or platform. `ooc export character` makes a file of the character alone, without anything about you.
 - After a change of version, paste the new `instructions.txt` if the [changelog](CHANGELOG.md) says so. Then type `ooc update` once, which brings your files up to date without changing the character. If `0-setup.md` is in your project, replace it first.

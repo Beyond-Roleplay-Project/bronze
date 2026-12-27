@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.11.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.12.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -8,13 +8,13 @@ You write to the character as you would to a person. The character has a life of
 - **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
 - **The files are read** at the start of every chat. If one is missing or cut off, the chat tells you and waits for it. After your first few saves, type ooc check once in the new chat to see that the latest save is in use.
 - **End of every chat:** say goodbye, then type ooc save. A goodbye reminds you while something is unsaved. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat. If you forgot, open that chat again and type ooc save there, as long as you have not saved a newer one.
-- **About once a week:** open a new chat and type ooc sleep. It asks you a question or two, then sorts the week into lasting memory. The save and the goodbye tell you when it is time.
+- **About once a week:** open a new chat and type ooc sleep. It sorts the week into lasting memory. If you chose it in the setup, it first asks you a question or two; ooc sleep auto and ooc sleep ask change that. What the character told you about their own life is added to their file as facts, which are kept for good. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
 - **Running notes**, only where the chat can save files itself: type ooc notes on. The chat then keeps a few short lines after every tenth message of yours, and if you forget a save, the next chat offers to save them. That answer takes a little longer. ooc notes off ends it.
 - **A new chat starts now**, on the real date. The days between have passed for them too, and the old scene is over. Say the day or the time if it matters, for example "it's Friday evening", because not every AI knows the hour.
 - **To go on from the last moment**, write on in the old chat, or open a new one and start with ooc continue, for example: ooc continue sorry, that was the neighbour. No time has passed then. It first says which saved moment it goes on from, so you notice if a save is missing. Do not save in an old chat once you have saved a newer one.
-- **A forgotten save:** if the last save is two or more days old and running notes are off, a new chat says so first.
+- **After a break:** if the last save is two or more days old and running notes are off, a new chat first says when the last save was. If you did not chat after that day, nothing is missing and you need not answer.
 
 ## How to play well
 - Be yourself and be specific. "The meeting ran two hours over and nobody said why" gives more than "bad day".
@@ -40,6 +40,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc help: where you are, what to do next, ideas. Or ask: ooc help how do I skip a week?
 - ooc save: at the end of every chat
 - ooc sleep: about once a week, in a new chat
+- ooc sleep ask, ooc sleep auto: whether a sleep asks you first or decides by itself
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
 - ooc continue [message]: first in a new chat, to go on from the last saved moment
@@ -64,8 +65,8 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Without a question: where we are (the number of saves, how many new things wait for the next sleep, how many points about the character are open), what to do next, the rhythm, the commands, three ideas to write.
 - Use everyday words, not the names of files and headings, unless I need them to do something.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, or at anything under Today and Week that has not come up in a chat, and do not build an idea on them. The user should find out in the chat.
-- The first line of the project instructions names their kit version. If it is older than the version of this file (0.11 is newer than 0.9), or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
-- If line 2 of 4-now.md has a Time or no Notes, the files are older than this kit: suggest ooc update.
+- The first line of the project instructions names their kit version. If it is older than the version of this file (0.12 is newer than 0.9), or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
+- If line 2 of 4-now.md has a Time, no Sleep or no Notes, the files are older than this kit: suggest ooc update.
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 End of how-to-play.md. Check word: compass
