@@ -1,6 +1,6 @@
 # Character kit: Bronze
 
-Version 0.14.0. [What changed](CHANGELOG.md)
+Version 0.15.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files.
 
@@ -31,6 +31,9 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - If you speak of something from a chat that was never saved, the chat tells you once when the last save was.
 - End a chat with `ooc save` and replace `4-now.md` in the project with the new one, unless the chat did it itself.
 - A goodbye reminds you once to save. The setup asks whether you want that; `ooc save reminder off` and `ooc save reminder on` change it. The save tells you when a sleep is due.
+- `ooc settings` lists every setting with its value now and what it does, for example `ooc repeat = no (yes/no)`. To change one, type it with the new value.
+- `ooc language basic`, `plain` or `natural` sets how hard the language is, and `ooc language German` changes the language. The setup asks for both and shows examples of each level.
+- `ooc repeat yes` begins each answer with your own message in correct, natural language. It helps if you are learning the language. The setup asks whether you want it.
 - `ooc narration off`, `1`, `2` or `3` sets how much the character shows of what they do, between asterisks, like `*she smiles with a smirk in it*`. The setup asks for it, and `ooc narration` alone shows one reply at each level.
 - `ooc notes on` keeps running notes in case you forget a save. It works only where the chat can save files into the project itself. `ooc notes off` ends it.
 - About once a week, open a new chat, type `ooc sleep` and replace the files it returns. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.

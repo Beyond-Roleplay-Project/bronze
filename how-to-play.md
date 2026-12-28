@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.14.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.15.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -11,6 +11,9 @@ You write to the character as you would to a person. The character has a life of
 - **About once a week:** open a new chat and type ooc sleep. It sorts the week into lasting memory. If you chose it in the setup, it first asks you a question or two; ooc sleep auto and ooc sleep ask change that. What the character told you about their own life is added to their file as facts, which are kept for good. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **Narration** is the short text between asterisks that shows what they do, like *she smiles with a smirk in it*. You chose how much of it you want in the setup: off, 1 (a gesture now and then), 2 (a gesture or two whenever something changes) or 3 (the whole scene when it opens or turns, a short gesture otherwise). At every level it follows the scene: more when something happens or a feeling changes, little or none while you two just talk. ooc narration 2 changes it, and ooc narration alone shows you the same reply at each level.
+- **Language:** you chose the language and how hard it may be in the setup: basic (for a beginner), plain (clear and simple) or natural (as a native speaker writes). They stay the same person at every level. ooc language basic changes the level, ooc language German the language, and ooc language alone shows examples of each level.
+- **Repeat**, if you turn it on: each answer begins with your own message in correct, natural words, after a > sign, and then they reply. It helps if you are learning the language. Very short messages are not repeated, and they never mention your mistakes. ooc repeat = yes turns it on, ooc repeat = no turns it off.
+- **Your settings:** ooc settings lists every choice with its value now and what it does. To change one, type it with the new value.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
 - **Running notes**, only where the chat can save files itself: type ooc notes on. The chat then keeps a few short lines after every tenth message of yours, and if you forget a save, the next chat offers to save them. That answer takes a little longer. ooc notes off ends it.
 - **A new chat starts now**, on the real date. The days between have passed for them too, and the old scene is over. Say the day or the time if it matters, for example "it's Friday evening", because not every AI knows the hour.
@@ -30,6 +33,7 @@ You write to the character as you would to a person. The character has a life of
 ## When something is off
 - They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
 - One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
+- The repeated line got you wrong: ooc fix I meant the red one. What you wrote yourself is what counts.
 - Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
 - They forgot something: ooc check says which save is in use and whether all is well. Below that it quotes the word at the end of each file. The words mean nothing; they only prove that the file was read to the end. If it was never saved, just tell them again.
 - You want to see who they have become, or what could be better: ooc character review. It changes nothing.
@@ -37,8 +41,9 @@ You write to the character as you would to a person. The character has a life of
 - You want to move, keep or share them: ooc export makes one file with everything, for a backup or a new project. It is private. ooc export character makes a file without anything about you, and shows you first what it takes out. To use either, paste the instructions into a new project and attach the file to the first chat. Before a move, save, and put the saved file into the old project. After it, go on in one place only.
 
 ## Commands
-Start the message with ooc. It then goes to the assistant, not to the character.
+Start the message with ooc. It then goes to the assistant, not to the character. For on and off you can also type yes and no.
 - ooc help: where you are, what to do next, ideas. Or ask: ooc help how do I skip a week?
+- ooc settings: every setting, its value now and what it does
 - ooc save: at the end of every chat
 - ooc sleep: about once a week, in a new chat
 - ooc sleep ask, ooc sleep auto: whether a sleep asks you first or decides by itself
@@ -46,7 +51,9 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
 - ooc continue [message]: first in a new chat, to go on from the last saved moment
+- ooc language basic, plain or natural, or ooc language German: how hard the language is, or which one
 - ooc narration off, 1, 2 or 3: how much they show of what they do, between asterisks
+- ooc repeat on, ooc repeat off: whether each answer begins with your message in correct language
 - ooc notes on, ooc notes off: running notes, in case you forget a save
 - ooc check: to see whether the files were read, and which save is in use
 - ooc character review: who they are now, what is open, what could be better
@@ -69,7 +76,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Use everyday words, not the names of files and headings, unless I need them to do something.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, or at anything under Today and Week that has not come up in a chat, and do not build an idea on them. The user should find out in the chat.
 - The first line of the project instructions names their kit version. If it is older than the version of this file (0.12 is newer than 0.9), or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
-- If line 2 of 4-now.md has a Time, no Sleep, no Reminder, no Narration or no Notes, the files are older than this kit: suggest ooc update.
+- If line 2 of 4-now.md has a Time, no Sleep, no Reminder, no Language, no Narration, no Repeat or no Notes, the files are older than this kit: suggest ooc update.
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 End of how-to-play.md. Check word: compass
