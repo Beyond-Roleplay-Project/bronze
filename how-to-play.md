@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.12.1. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.13.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -10,6 +10,7 @@ You write to the character as you would to a person. The character has a life of
 - **End of every chat:** say goodbye, then type ooc save. A goodbye reminds you while something is unsaved. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat. If you forgot, open that chat again and type ooc save there, as long as you have not saved a newer one.
 - **About once a week:** open a new chat and type ooc sleep. It sorts the week into lasting memory. If you chose it in the setup, it first asks you a question or two; ooc sleep auto and ooc sleep ask change that. What the character told you about their own life is added to their file as facts, which are kept for good. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
+- **Narration** is the short text between asterisks that shows what they do, like *she smiles with a smirk in it*. You chose how much of it you want in the setup: off, 1 (a gesture now and then), 2 (a gesture or two whenever something changes) or 3 (the whole scene when it opens or turns, a short gesture otherwise). At every level it follows the scene: more when something happens or a feeling changes, little or none while you two just talk. ooc narration 2 changes it, and ooc narration alone shows you the same reply at each level.
 - **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
 - **Running notes**, only where the chat can save files itself: type ooc notes on. The chat then keeps a few short lines after every tenth message of yours, and if you forget a save, the next chat offers to save them. That answer takes a little longer. ooc notes off ends it.
 - **A new chat starts now**, on the real date. The days between have passed for them too, and the old scene is over. Say the day or the time if it matters, for example "it's Friday evening", because not every AI knows the hour.
@@ -44,6 +45,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc voice [what slipped]: when the tone is off
 - ooc fix [how]: to rewrite the last reply
 - ooc continue [message]: first in a new chat, to go on from the last saved moment
+- ooc narration off, 1, 2 or 3: how much they show of what they do, between asterisks
 - ooc notes on, ooc notes off: running notes, in case you forget a save
 - ooc check: to see whether the files were read, and which save is in use
 - ooc character review: who they are now, what is open, what could be better
@@ -66,7 +68,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Use everyday words, not the names of files and headings, unless I need them to do something.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, or at anything under Today and Week that has not come up in a chat, and do not build an idea on them. The user should find out in the chat.
 - The first line of the project instructions names their kit version. If it is older than the version of this file (0.12 is newer than 0.9), or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
-- If line 2 of 4-now.md has a Time, no Sleep or no Notes, the files are older than this kit: suggest ooc update.
+- If line 2 of 4-now.md has a Time, no Sleep, no Narration or no Notes, the files are older than this kit: suggest ooc update.
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
 End of how-to-play.md. Check word: compass
