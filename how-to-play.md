@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.15.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.16.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -14,7 +14,7 @@ You write to the character as you would to a person. The character has a life of
 - **Language:** you chose the language and how hard it may be in the setup: basic (for a beginner), plain (clear and simple) or natural (as a native speaker writes). They stay the same person at every level. ooc language basic changes the level, ooc language German the language, and ooc language alone shows examples of each level.
 - **Repeat**, if you turn it on: each answer begins with your own message in correct, natural words, after a > sign, and then they reply. It helps if you are learning the language. Very short messages are not repeated, and they never mention your mistakes. ooc repeat = yes turns it on, ooc repeat = no turns it off.
 - **Your settings:** ooc settings lists every choice with its value now and what it does. To change one, type it with the new value.
-- **The files:** if the chat can save into the project itself, you do nothing. If not, replace the old file with the new one.
+- **The files:** if the chat can save into the project itself, you do nothing. If not, delete the old file and upload the new one. 0-rules.md holds the rules of the game and changes only with ooc update.
 - **Running notes**, only where the chat can save files itself: type ooc notes on. The chat then keeps a few short lines after every tenth message of yours, and if you forget a save, the next chat offers to save them. That answer takes a little longer. ooc notes off ends it.
 - **A new chat starts now**, on the real date. The days between have passed for them too, and the old scene is over. Say the day or the time if it matters, for example "it's Friday evening", because not every AI knows the hour.
 - **To go on from the last moment**, write on in the old chat, or open a new one and start with ooc continue, for example: ooc continue sorry, that was the neighbour. No time has passed then. It first says which saved moment it goes on from, so you notice if a save is missing. Do not save in an old chat once you have saved a newer one.
@@ -59,7 +59,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character review: who they are now, what is open, what could be better
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
-- ooc update: bring the files of an older kit up to date
+- ooc update: get the newest rules of the kit. You and the character stay as you are
 - ooc export: one private file with everything, to keep or to move
 - ooc export character: the character alone, without you, to share or start again
 
@@ -75,7 +75,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - Without a question: where we are (the number of saves, how many new things wait for the next sleep, how many points about the character are open), what to do next, the rhythm, the commands, three ideas to write.
 - Use everyday words, not the names of files and headings, unless I need them to do something.
 - Never reveal or hint at the lines under Not said yet in 4-now.md, or at anything under Today and Week that has not come up in a chat, and do not build an idea on them. The user should find out in the chat.
-- The first line of the project instructions names their kit version. If it is older than the version of this file (0.12 is newer than 0.9), or there is none, say so in one line and give the link to the new ones: https://github.com/lathandirthepilgrim/oneroleplay/blob/main/instructions.txt
+- Line 2 of 0-rules.md names the kit version of this project. If it is older than the version of this file (0.12 is newer than 0.9), or there is no 0-rules.md, say so in one line and suggest ooc update.
 - If line 2 of 4-now.md has a Time, no Sleep, no Reminder, no Language, no Narration, no Repeat or no Notes, the files are older than this kit: suggest ooc update.
 - A question gets only its answer. Help asked again in the same chat: only what changed and the next step.
 
