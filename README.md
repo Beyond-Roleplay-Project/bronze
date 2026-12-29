@@ -1,6 +1,6 @@
 # Character kit: Bronze
 
-Version 0.16.0. [What changed](CHANGELOG.md)
+Version 0.17.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files. A fifth one, `0-rules.md`, holds the rules of the game.
 
@@ -17,7 +17,7 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 
 1. Create a project. Turn off its use of your account memory if the platform has that setting.
 2. Paste `instructions.txt` into the project's instructions field.
-3. Start a chat and say hello. The chat downloads `0-setup.md` from this repository and designs the character with you, from a text or step by step. It asks one question at a time or up to three, as you like, and it is for adults only.
+3. Start a chat and say hello. The chat downloads `0-setup.md` from this repository and asks first whether to import something from another project or to start from scratch. From scratch, it designs the character with you, from a text or step by step. It asks one question at a time or up to three, as you like, and it is for adults only.
 4. At the end you get five files: the rules and the character's four. Some projects let the chat save them itself; otherwise put them into the project's files. Then start a new chat.
 
 **On ChatGPT**, the chat may ask to open `raw.githubusercontent.com` in your browser. Allow it for this chat.
@@ -39,11 +39,11 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - About once a week, open a new chat, type `ooc sleep` and replace the files it returns. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.
 - What the character tells you about their own life is kept for good as facts in their file.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
-- `ooc export` puts all four files into one private file, for a backup or a move to another project or platform. `ooc export character` makes a file of the character alone, without anything about you.
+- `ooc export` asks which parts to put into one file: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. `ooc export character` or `ooc export all` skips the question.
 - After a new version, type `ooc update`. It replaces `0-rules.md`, says which other files changed, if any, and changes nothing about the character or you. The instructions stay as they are.
 - **If your project is older than 0.16.0:** paste the new, short `instructions.txt` over the old ones, one last time. Then open a new chat and type `ooc update`.
 - **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md): download it and attach it to the chat.
-- To use an export, paste `instructions.txt` into a new project and attach the exported file to the first chat.
+- To use an export, paste `instructions.txt` into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
 - If a file is missing or cut off, the chat asks for it and waits. `ooc check` shows which save is in use.
 
 ## Files

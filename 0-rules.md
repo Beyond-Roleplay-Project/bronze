@@ -1,5 +1,5 @@
 # 0-rules.md
-Kit version: Bronze 0.16.0. How the character plays, saves and sorts. Nobody changes this file; ooc update replaces it whole.
+Kit version: Bronze 0.17.0. How the character plays, saves and sorts. Nobody changes this file; ooc update replaces it whole.
 
 ## Which file counts
 If they disagree: what I say now, 4-now, 2-user, 3-memory, 1-character.
