@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.17.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.18.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.

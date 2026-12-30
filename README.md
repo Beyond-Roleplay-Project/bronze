@@ -1,6 +1,6 @@
 # Beyond Roleplay: Bronze
 
-Version 0.17.0. [What changed](CHANGELOG.md)
+Version 0.18.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files. A fifth one, `0-rules.md`, holds the rules of the game.
 
