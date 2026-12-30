@@ -46,6 +46,10 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - To use an export, paste `instructions.txt` into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
 - If a file is missing or cut off, the chat asks for it and waits. `ooc check` shows which save is in use.
 
+## Questions, ideas and bugs
+
+The [community](https://github.com/Beyond-Roleplay-Project/community) is the place to ask a question, suggest an idea, report a bug or talk about playing. Reading is open to everyone; writing needs a free GitHub account. Everything there is public, so leave out your files and the private parts of your story.
+
 ## Files
 
 | File | What it is |
