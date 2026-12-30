@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.19.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.20.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -27,7 +27,8 @@ You write to the character as you would to a person. The character has a life of
 - To meet in person, set the scene in one sentence: "We are on the morning train, you have the window seat."
 - The story has its own calendar. An evening can take you a week of chats, if you type ooc continue each time. Any other new chat moves it to the real date, or to its next day if the story is already further on.
 - There are things they have not told you. Do not read 4-now.md if you want to find out in the chat.
-- Do not hurry. Open points about the character are settled in play, at most one per chat, and closeness takes weeks.
+- Sometimes the chat asks you a question in brackets that starts with ooc. Then something about the character is not decided yet, and the next moment depends on it. Pick a letter, answer in your own words, or type: you choose. The story goes on from there, and a save keeps your answer.
+- Do not hurry. Open points about the character are settled in play, and closeness takes weeks.
 - You can tell invented things about yourself. They are remembered as true.
 
 ## When something is off
