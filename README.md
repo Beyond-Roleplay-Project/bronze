@@ -1,4 +1,4 @@
-# Character kit: Bronze
+# Beyond Roleplay: Bronze
 
 Version 0.17.0. [What changed](CHANGELOG.md)
 
@@ -22,7 +22,7 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 
 **On ChatGPT**, the chat may ask to open `raw.githubusercontent.com` in your browser. Allow it for this chat.
 
-**If the download fails anyway**, download [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md), add it to the project's files and say hello again. Leave it there after the setup, because `ooc help`, `ooc character`, `ooc notes`, `ooc update` and `ooc export` use it too.
+**If the download fails anyway**, download [`0-setup.md`](https://github.com/Beyond-Roleplay-Project/bronze/blob/main/0-setup.md), add it to the project's files and say hello again. Leave it there after the setup, because `ooc help`, `ooc character`, `ooc notes`, `ooc update` and `ooc export` use it too.
 
 ## After that
 
@@ -42,7 +42,7 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - `ooc export` asks which parts to put into one file: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. `ooc export character` or `ooc export all` skips the question.
 - After a new version, type `ooc update`. It replaces `0-rules.md`, says which other files changed, if any, and changes nothing about the character or you. The instructions stay as they are.
 - **If your project is older than 0.16.0:** paste the new, short `instructions.txt` over the old ones, one last time. Then open a new chat and type `ooc update`.
-- **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/lathandirthepilgrim/oneroleplay/blob/main/0-setup.md): download it and attach it to the chat.
+- **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/Beyond-Roleplay-Project/bronze/blob/main/0-setup.md): download it and attach it to the chat.
 - To use an export, paste `instructions.txt` into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
 - If a file is missing or cut off, the chat asks for it and waits. `ooc check` shows which save is in use.
 
