@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.20.2. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.20.3. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -60,7 +60,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character review: who they are now, what is open, what could be better
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
-- ooc update: get the newest rules of the kit. You and the character stay as you are
+- ooc update: get the newest rules of the kit, with a list of what changed since your version. You and the character stay as you are
 - ooc export: asks which parts you want, 1 character, 2 story, 3 settings, then gives you one file. All three are a full copy, to keep or to start again somewhere else
 - ooc export character, or any other parts, or all: the same without the question. The character without the story holds nothing about you
 
