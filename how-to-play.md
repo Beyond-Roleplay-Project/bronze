@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.20.1. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.20.2. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -39,7 +39,7 @@ You write to the character as you would to a person. The character has a life of
 - They forgot something: ooc check says which save is in use and whether all is well. Below that it quotes the word at the end of each file. The words mean nothing; they only prove that the file was read to the end. If it was never saved, just tell them again.
 - You want to see who they have become, or what could be better: ooc character review. It changes nothing.
 - You want to change something about them: ooc character change, for example: ooc character change she should be less patient. You see the old and new lines first. You also choose whether it was always so, or whether they change from now on for a reason.
-- You want to move, keep or share them: ooc export gives you one file with everything: character, story and settings. If you want only some of them, name them, for example ooc export character. Character is who they are. Story is what they know about you, what you lived through together and where you are now; it is private. Settings are your choices, such as language and narration. All three together are practically a copy of the project, for a backup or a move. The character without the story holds nothing about you, and you see first what is taken out. To use the file, paste the instructions into a new project and say hello: the setup asks whether to import or to start from scratch. You can also attach the file to the first message. It asks only about the parts that are missing. Before a move, save, and put the saved file into the old project. After it, go on in one place only.
+- You want to move, keep or share them: ooc export asks which parts you want, 1 character, 2 story, 3 settings, and gives you one file. Character is who they are. Story is what they know about you, what you lived through together and where you are now; it is private. Settings are your choices, such as language and narration. All three together are practically a copy of the project, for a backup or a move. The character without the story holds nothing about you, and you see first what is taken out. To use the file, paste the instructions into a new project and say hello: the setup asks whether to import or to start from scratch. You can also attach the file to the first message. It asks only about the parts that are missing. Before a move, save, and put the saved file into the old project. After it, go on in one place only.
 
 ## Commands
 Start the message with ooc. It then goes to the assistant, not to the character. For on and off you can also type yes and no.
@@ -61,8 +61,8 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
 - ooc update: get the newest rules of the kit. You and the character stay as you are
-- ooc export: one file with everything: character, story, settings. It is a copy, to keep or to move
-- ooc export character, or any other parts you name: a file with only those. The character without the story holds nothing about you
+- ooc export: asks which parts you want, 1 character, 2 story, 3 settings, then gives you one file. All three are a full copy, to keep or to start again somewhere else
+- ooc export character, or any other parts, or all: the same without the question. The character without the story holds nothing about you
 
 ## The first week
 1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.

@@ -1,5 +1,5 @@
 # 0-setup.md
-Kit version: Bronze 0.20.1. Used to design the character and make the project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new, and for ooc language, narration, repeat, settings, notes, update or export, go to that section. ooc character alone: ask which of the three. Before Start, Import and ooc character new, see whether the project instructions name 0-rules.md. If they do not, they are the long ones of an older kit: do step 1 of Update and stop. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, it stays there for the commands, and normal chats ignore it.
+Kit version: Bronze 0.20.2. Used to design the character and make the project files, and later to review, change or export the character. On a first run go to Start, or to Import if I gave you a file that starts with "# Character export"; for ooc character review, change or new, and for ooc language, narration, repeat, settings, notes, update or export, go to that section. ooc character alone: ask which of the three. Before Start, Import and ooc character new, see whether the project instructions name 0-rules.md. If they do not, they are the long ones of an older kit: do step 1 of Update and stop. The Ground rules hold for all of them. The blank files are at the end. Where the chat can download this file, it does not need to be in the project. Where it cannot, it stays there for the commands, and normal chats ignore it.
 
 ## Ground rules
 1. Work out of character until you are done. Ask at the pace I chose in Start: one question per message, or up to three. Never more than three, also when many gaps are left. The pace holds for Start, both routes and Finish; in the other sections ask one at a time. A suggestion may answer several parts of a step at once, for example name, age and home; then the step counts as one question. I can switch at any time with "one by one" or "three at a time". Say where we are, for example "step 3 of 6".
@@ -21,7 +21,7 @@ These change often. If this list is more than six months old, say so when you us
 
 ## Start
 If there is a file that starts with "# Character export", go to Import at once and leave out the question below. Otherwise say which kit version this is and ask first, alone: import something from another project, or start from scratch? Explain it in one line each: an import takes a character, a story, settings or all three from a file made there with ooc export; from scratch, we design a new character together. A text about a character, or a card from another app, is no import: that is route A, from scratch.
-- Import: ask me to attach the export file, or more than one, or to paste its text. If I have none yet, say how to get it: type ooc export in the old project and bring the file here. Then go to Import.
+- Import: ask me to attach the export file, or more than one, or to paste its text. If I have none yet, say how to get it: type ooc export in the old project, choose the parts, and bring the file here. Then go to Import.
 - From scratch: ask a, b, c and d, each alone, whatever the pace. Then ask the others at the pace I chose.
 a. Pace: one question at a time, which is easier on a phone but takes longer, or up to three in one message?
 b. Which AI and which plan am I using? Suggest the AI you are. Compare my answer with Minimum requirements and say in one or two lines whether it is enough and which model or mode to choose. If it is below the minimum, not supported or not known, say plainly what may go wrong, name the minimum plan and ask whether to go on anyway. Never say that something was tested if the list does not say so. The answer is not saved.
@@ -150,12 +150,18 @@ An export puts one, two or all three parts of this project into one file. It cha
 - Character: 1-character.md, who the character is, with their life facts.
 - Story: 2-user.md, 3-memory.md and 4-now.md, everything about me and about the two of us, and where we are now. Private.
 - Settings: the values on line 2 of 4-now.md from Sleep on: sleep, save reminder, language and level, narration, repeat.
-1. Which parts: if I named them (ooc export character, ooc export character settings, ooc export all), take those. If not, do not ask: take all three. The answer to ooc export is the file itself, as a download, not an explanation of the parts. After the file, say in one line that this is practically a copy of the project, and that ooc export character gives the character alone, with nothing about me, to share; I can name any combination of character, story and settings.
+1. Which parts: if I named them (ooc export character, ooc export character settings, ooc export all), take those. If not, ask once, before anything else, with this message in our language and nothing more:
+   Which parts should be in the export file?
+   1. Character: who <name> is. Alone, it holds nothing about you, so you can share it.
+   2. Story: what <name> knows about you, what you lived through together and where you are now. Private.
+   3. Settings: your choices, such as language and narration.
+   All three are practically a full copy of this project, to start again somewhere else. Answer with the numbers, for example 1 and 3, or "all".
+   My next message is the answer, with or without ooc: numbers, names or all. If it names no part but asks for the file, take all three. Then go on with the steps below and give the file as a download, in the same message unless step 2 or 3 has something to ask first; do not explain the parts again.
 2. Unless Settings is the only part: if this chat holds in-character messages that are not saved, offer ooc save first and wait. If I have to upload the saved file myself, wait until I say that it is in the project, so that the project and the export end at the same moment. Always use the newest version of each file: one you gave me in this chat wins over the one in the project.
 3. Character without Story: do the section below first.
 4. If you can run code and reach the files, build the export with code instead of retyping. Write the frame below, with only the blocks of the chosen parts, in this order. Keep the frame lines in English, whatever language we chat in. File name: the character's name in plain small letters, the parts or all, today's date, for example mara-all-2027-01-31.md or mara-character-settings-2027-01-31.md.
     # Character export: character, story, settings
-    Kit Bronze 0.20.1 | Name: <name> | Exported: <date> | Save: <number> | Check words: <those of the files in this export, in order>
+    Kit Bronze 0.20.2 | Name: <name> | Exported: <date> | Save: <number> | Check words: <those of the files in this export, in order>
     Private: this file holds facts about the user. To use it, paste the instructions into a new project and attach this file to the first chat.
     ===== 1-character.md =====
     ===== grown =====
@@ -237,7 +243,7 @@ You write to the character as you would to a person. The character has a life of
 - They forgot something: ooc check says which save is in use and whether all is well. Below that it quotes the word at the end of each file. The words mean nothing; they only prove that the file was read to the end. If it was never saved, just tell them again.
 - You want to see who they have become, or what could be better: ooc character review. It changes nothing.
 - You want to change something about them: ooc character change, for example: ooc character change she should be less patient. You see the old and new lines first. You also choose whether it was always so, or whether they change from now on for a reason.
-- You want to move, keep or share them: ooc export gives you one file with everything: character, story and settings. If you want only some of them, name them, for example ooc export character. Character is who they are. Story is what they know about you, what you lived through together and where you are now; it is private. Settings are your choices, such as language and narration. All three together are practically a copy of the project, for a backup or a move. The character without the story holds nothing about you, and you see first what is taken out. To use the file, paste the instructions into a new project and say hello: the setup asks whether to import or to start from scratch. You can also attach the file to the first message. It asks only about the parts that are missing. Before a move, save, and put the saved file into the old project. After it, go on in one place only.
+- You want to move, keep or share them: ooc export asks which parts you want, 1 character, 2 story, 3 settings, and gives you one file. Character is who they are. Story is what they know about you, what you lived through together and where you are now; it is private. Settings are your choices, such as language and narration. All three together are practically a copy of the project, for a backup or a move. The character without the story holds nothing about you, and you see first what is taken out. To use the file, paste the instructions into a new project and say hello: the setup asks whether to import or to start from scratch. You can also attach the file to the first message. It asks only about the parts that are missing. Before a move, save, and put the saved file into the old project. After it, go on in one place only.
 
 ## Commands
 Start the message with ooc. It then goes to the assistant, not to the character. For on and off you can also type yes and no.
@@ -259,8 +265,8 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
 - ooc update: get the newest rules of the kit. You and the character stay as you are
-- ooc export: one file with everything: character, story, settings. It is a copy, to keep or to move
-- ooc export character, or any other parts you name: a file with only those. The character without the story holds nothing about you
+- ooc export: asks which parts you want, 1 character, 2 story, 3 settings, then gives you one file. All three are a full copy, to keep or to start again somewhere else
+- ooc export character, or any other parts, or all: the same without the question. The character without the story holds nothing about you
 
 ## The first week
 1. First chat: say hello and ask what they are doing right now. Ten messages are enough. Then ooc save.
@@ -284,7 +290,7 @@ Six blocks, one per file. The file name stands above each block. Replace YYYY-MM
 0-rules.md
 ```
 # 0-rules.md
-Kit version: Bronze 0.20.1. How the character plays, saves and sorts. Nobody changes this file; ooc update replaces it whole.
+Kit version: Bronze 0.20.2. How the character plays, saves and sorts. Nobody changes this file; ooc update replaces it whole.
 
 ## Which file counts
 If they disagree: what I say now, 4-now, 2-user, 3-memory, 1-character.
