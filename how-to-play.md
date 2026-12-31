@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.21.0. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.22.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -8,13 +8,13 @@ You write to the character as you would to a person. The character has a life of
 - **Each chat is one sitting**, about 20 to 40 messages. Then start a new one. Long chats wear the character down.
 - **The files are read** at the start of every chat. If one is missing or cut off, the chat tells you and waits for it. After your first few saves, type ooc check once in the new chat to see that the latest save is in use.
 - **End of every chat:** say goodbye, then type ooc save. A goodbye reminds you once while something is unsaved; ooc save reminder off stops that, ooc save reminder on brings it back. What you do not save is forgotten. Read the short list of changes and say what is wrong before you close the chat. If you forgot, open that chat again and type ooc save there, as long as you have not saved a newer one.
-- **About once a week:** open a new chat and type ooc sleep. It sorts the week into lasting memory. If you chose it in the setup, it first asks you a question or two; ooc sleep auto and ooc sleep ask change that. What the character told you about their own life is added to their file as facts, which are kept for good. The save tells you when it is time.
+- **About once a week:** open a new chat and type ooc sleep. It sorts the week into lasting memory. If you chose it in the setup, it first asks you a question or two, also whether something about the chats should be better, and at the end it names what they are still missing as a person, with ideas to choose from. A sleep that decides by itself only tells you. ooc sleep auto and ooc sleep ask change that. What the character told you about their own life is added to their file as facts, which are kept for good. The save tells you when it is time.
 - **Once a month:** type ooc character review, and read 2-user.md. Correct what no longer fits.
 - **Narration** is the short text between asterisks that shows what they do, like *she smiles with a smirk in it*. You chose how much of it you want in the setup: off, 1 (a gesture now and then), 2 (a gesture or two whenever something changes) or 3 (the whole scene when it opens or turns, a short gesture otherwise). At every level it follows the scene: more when something happens or a feeling changes, little or none while you two just talk. ooc narration 2 changes it, and ooc narration alone shows you the same reply at each level.
 - **Language:** you chose the language and how hard it may be in the setup: basic (for a beginner), plain (clear and simple) or natural (as a native speaker writes). They stay the same person at every level. ooc language basic changes the level, ooc language German the language, and ooc language alone shows examples of each level.
 - **Repeat**, if you turn it on: each answer begins with your own message in correct, natural words, after a > sign, and then they reply. It helps if you are learning the language. Very short messages are not repeated, and they never mention your mistakes. ooc repeat = yes turns it on, ooc repeat = no turns it off.
 - **Your settings:** ooc settings lists every choice with its value now and what it does. To change one, type it with the new value.
-- **The files:** if the chat can save into the project itself, you do nothing. If not, delete the old file and upload the new one. 0-rules.md holds the rules of the game and changes only with ooc update.
+- **The files:** if the chat can save into the project itself, you do nothing. If not, delete the old file and upload the new one. 0-rules.md holds the rules of the game, 0-sleep.md those of a sleep; both change only with ooc update.
 - **Running notes**, only where the chat can save files itself: type ooc notes on. The chat then keeps a few short lines after every tenth message of yours, and if you forget a save, the next chat offers to save them. That answer takes a little longer. ooc notes off ends it.
 - **A new chat starts now**, on the real date. The days between have passed for them too, and the old scene is over. Say the day or the time if it matters, for example "it's Friday evening", because not every AI knows the hour.
 - **To go on from the last moment**, write on in the old chat, or open a new one and start with ooc continue, for example: ooc continue sorry, that was the neighbour. No time has passed then. It first says which saved moment it goes on from, so you notice if a save is missing. Do not save in an old chat once you have saved a newer one.
@@ -32,6 +32,8 @@ You write to the character as you would to a person. The character has a life of
 - You can tell invented things about yourself. They are remembered as true.
 
 ## When something is off
+- Something about the chats bothers you again and again: say it at the next sleep, for example: ooc sleep fewer questions. The sleep looks for the cause in the files, and the next one asks whether it got better.
+- They have little of their own to tell, or nobody in their life but you: ooc character fill offers ideas, and you pick by number.
 - They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
 - You did not understand a reply: ooc hint explains it sentence by sentence, what it means and why they said it. They know nothing of it, and the story goes on where it was.
 - One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
@@ -47,7 +49,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc help: where you are, what to do next, ideas. Or ask: ooc help how do I skip a week?
 - ooc settings: every setting, its value now and what it does
 - ooc save: at the end of every chat
-- ooc sleep: about once a week, in a new chat
+- ooc sleep: about once a week, in a new chat. Add what should be better, if you like: ooc sleep fewer questions
 - ooc sleep ask, ooc sleep auto: whether a sleep asks you first or decides by itself
 - ooc save reminder on, ooc save reminder off: whether a goodbye reminds you to save
 - ooc voice [what slipped]: when the tone is off
@@ -60,6 +62,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc notes on, ooc notes off: running notes, in case you forget a save
 - ooc check: to see whether the files were read, and which save is in use
 - ooc character review: who they are now, what is open, what could be better
+- ooc character fill: what they are missing as a person, with ideas to choose from
 - ooc character change [what]: to change something about them
 - ooc character new: to start over with a new character
 - ooc update: get the newest rules of the kit, with a list of what changed since your version. You and the character stay as you are
