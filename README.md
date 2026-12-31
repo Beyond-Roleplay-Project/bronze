@@ -1,6 +1,6 @@
 # Beyond Roleplay: Bronze
 
-Version 0.20.0. [What changed](CHANGELOG.md)
+Version 0.20.1. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files. A fifth one, `0-rules.md`, holds the rules of the game.
 
@@ -39,8 +39,8 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - About once a week, open a new chat, type `ooc sleep` and replace the files it returns. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.
 - What the character tells you about their own life is kept for good as facts in their file.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
-- `ooc export` asks which parts to put into one file: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. `ooc export character` or `ooc export all` skips the question.
-- After a new version, type `ooc update`. It replaces `0-rules.md`, says which other files changed, if any, and changes nothing about the character or you. The instructions stay as they are.
+- `ooc export` gives you one file with everything: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. For only some parts, name them, for example `ooc export character`.
+- After a new version, type `ooc update`. It saves the new `0-rules.md` over the old one, if your chat can save into the project, says which other files changed, if any, and changes nothing about the character or you. The instructions stay as they are.
 - **If your project is older than 0.16.0:** paste the new, short `instructions.txt` over the old ones, one last time. Then open a new chat and type `ooc update`.
 - **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/Beyond-Roleplay-Project/bronze/blob/main/0-setup.md): download it and attach it to the chat.
 - To use an export, paste `instructions.txt` into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
