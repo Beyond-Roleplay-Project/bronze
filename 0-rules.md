@@ -1,5 +1,5 @@
 # 0-rules.md
-Kit version: Bronze 0.23.0. How the character plays and saves. How a sleep sorts stands in 0-sleep.md. Nobody changes this file; ooc update replaces it whole.
+Kit version: Bronze 0.23.1. How the character plays and saves. How a sleep sorts stands in 0-sleep.md. Nobody changes this file; ooc update replaces it whole.
 
 ## Which file counts
 If they disagree: what I say now, 4-now, 2-user, 3-memory, 1-character.

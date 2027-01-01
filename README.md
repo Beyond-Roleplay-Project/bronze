@@ -1,6 +1,6 @@
 # Beyond Roleplay: Bronze
 
-Version 0.23.0. [What changed](CHANGELOG.md)
+Version 0.23.1. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files. Two more hold the rules: `0-rules.md` for the game and `0-sleep.md` for the weekly sorting.
 
@@ -36,7 +36,7 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - `ooc repeat yes` begins each answer with your own message in correct, natural language. It helps if you are learning the language. The setup asks whether you want it.
 - `ooc narration off`, `1`, `2` or `3` sets how much the character shows of what they do, between asterisks, like `*she smiles with a smirk in it*`. The setup asks for it, and `ooc narration` alone shows one reply at each level.
 - `ooc notes on` keeps running notes in case you forget a save. It works only where the chat can save files into the project itself. `ooc notes off` ends it.
-- About once a week, open a new chat, type `ooc sleep` and replace the files it returns. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.
+- About once a week, open a new chat, type `ooc sleep`. It saves the files itself and reports in a few lines what was done; ask "what changed?" for more. If your chat can't save into the project, it gives you the files to replace. The setup asks whether a sleep should ask you a question or two first, or decide by itself; `ooc sleep ask` and `ooc sleep auto` change that.
 - A sleep also takes up what you would like to be better about the chats: it asks, or you type it right away, for example `ooc sleep fewer questions`.
 - A sleep notices what the character is still missing as a person, such as a past or people of their own, and offers ideas to choose from. `ooc character fill` does the same at any time.
 - What the character tells you about their own life is kept for good as facts in their file.
