@@ -16,7 +16,10 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 ## Start
 
 1. Create a project. Turn off its use of your account memory if the platform has that setting.
-2. Paste `instructions.txt` into the project's instructions field.
+2. Paste the text for your AI into the project's instructions field. They differ only in where the files are and how they are saved:
+   - Claude: [`instructions-claude.txt`](instructions-claude.txt)
+   - ChatGPT: [`instructions-chatgpt.txt`](instructions-chatgpt.txt). The files go into a folder of your library that has the same name as the project, so give each project a name of its own. This is new and still being tested. After the first saves, check with `ooc check` in a new chat.
+   - Grok: [`instructions-grok.txt`](instructions-grok.txt)
 3. Start a chat and say hello. The chat downloads `0-setup.md` from this repository and asks first whether to import something from another project or to start from scratch. From scratch, it designs the character with you, from a text or step by step. It asks one question at a time or up to three, as you like, and it is for adults only.
 4. At the end you get six files: the two with the rules and the character's four. Some projects let the chat save them itself; otherwise put them into the project's files. Then start a new chat.
 
@@ -43,9 +46,10 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
 - `ooc export` asks which parts you want and gives you one file: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. `ooc export character` or `ooc export all` skips the question.
 - After a new version, type `ooc update`. It saves the new `0-rules.md` and `0-sleep.md` over the old ones, if your chat can save into the project, lists what changed since your version, from the [change log](CHANGELOG.md), and changes nothing about the character or you. The instructions stay as they are.
+- **If your project already runs with `instructions.txt`**, keep it; it goes on working. On ChatGPT, do not swap it for the new text while your files are in the project's sources: the new text looks only in the library.
 - **If your project is older than 0.16.0:** paste the new, short `instructions.txt` over the old ones, one last time. Then open a new chat and type `ooc update`.
 - **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/Beyond-Roleplay-Project/bronze/blob/main/0-setup.md): download it and attach it to the chat.
-- To use an export, paste `instructions.txt` into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
+- To use an export, paste the instructions for your AI into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
 - If a file is missing or cut off, the chat asks for it and waits. `ooc check` shows which save is in use.
 
 ## Questions, ideas and bugs
@@ -56,7 +60,8 @@ The [community](https://github.com/Beyond-Roleplay-Project/community) is the pla
 
 | File | What it is |
 | --- | --- |
-| `instructions.txt` | The project instructions, short, pasted once |
+| `instructions-claude.txt`, `instructions-chatgpt.txt`, `instructions-grok.txt` | The project instructions for each AI, short, pasted once |
+| `instructions.txt` | The general project instructions, for projects that already use them |
 | `0-rules.md` | How the character plays and saves. It lies in every project, and `ooc update` replaces it |
 | `0-sleep.md` | How a sleep sorts the week. It lies in every project, only `ooc sleep` and `ooc character fill` open it, and `ooc update` replaces it |
 | `0-setup.md` | The setup, review, change, export and import of a character, the settings, the update, and the blank files at its end |
