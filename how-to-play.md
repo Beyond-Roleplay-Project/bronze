@@ -1,5 +1,5 @@
 # How to play
-Kit version: Bronze 0.23.1. The same guide is inside 0-setup.md, where ooc help reads it.
+Kit version: Bronze 0.24.0. The same guide is inside 0-setup.md, where ooc help reads it.
 
 ## The idea
 You write to the character as you would to a person. The character has a life of their own, remembers you through four files, and changes slowly. Nothing has to happen: an ordinary evening chat is the game.
@@ -36,6 +36,7 @@ You write to the character as you would to a person. The character has a life of
 - They have little of their own to tell, or nobody in their life but you: ooc character fill offers ideas, and you pick by number.
 - They sound wrong: ooc voice, and name it, for example: ooc voice too polite.
 - You did not understand a reply: ooc hint explains it sentence by sentence, what it means and why they said it. They know nothing of it, and the story goes on where it was.
+- You wonder why a reply came out the way it did: ooc analysis lists what shaped it, file by file. The line you find there is the one to change.
 - One reply is wrong: ooc fix shorter, or ooc fix she would not say that.
 - The repeated line got you wrong: ooc fix I meant the red one. What you wrote yourself is what counts.
 - Something should not be remembered: say it before you save, for example: ooc leave the argument out of the save.
@@ -67,6 +68,7 @@ Start the message with ooc. It then goes to the assistant, not to the character.
 - ooc character new: to start over with a new character
 - ooc update: get the newest rules of the kit, with a list of what changed since your version. You and the character stay as you are
 - ooc export: asks which parts you want, 1 character, 2 story, 3 settings, then gives you one file. All three are a full copy, to keep or to start again somewhere else
+- ooc analysis: what shaped the last reply, file by file, with the line and its impact. ooc analysis and a few words only that part
 - ooc transcript: this whole chat, word for word, as a file, to judge how well it was played or to show a fault. It is private
 - ooc export character, or any other parts, or all: the same without the question. The character without the story holds nothing about you
 
