@@ -1,6 +1,6 @@
 # Beyond Roleplay: Bronze
 
-Version 0.25.0. [What changed](CHANGELOG.md)
+Version 0.26.0. [What changed](CHANGELOG.md)
 
 A chat with one character, run as a project in ChatGPT, Claude or Grok. The character is designed in the first chat and remembers you through four small files. Two more hold the rules: `0-rules.md` for the game and `0-sleep.md` for the weekly sorting.
 
@@ -16,7 +16,7 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 ## Start
 
 1. Create a project. Turn off its use of your account memory if the platform has that setting.
-2. Paste the text for your AI into the project's instructions field. They differ only in where the files are and how they are saved:
+2. Paste the text for your AI into the project's instructions field. They differ in where the files are and how they are saved, and the one for Grok also says how the character is with you, because Grok needs that:
    - Claude: [`instructions-claude.txt`](instructions-claude.txt)
    - ChatGPT: [`instructions-chatgpt.txt`](instructions-chatgpt.txt). The files go into a folder of your library that has the same name as the project, so give each project a name of its own. This is new and still being tested. After the first saves, check with `ooc check` in a new chat.
    - Grok: [`instructions-grok.txt`](instructions-grok.txt)
@@ -43,10 +43,11 @@ Checked on 27 December 2026. These limits change often, and the setup asks which
 - A sleep also takes up what you would like to be better about the chats: it asks, or you type it right away, for example `ooc sleep fewer questions`.
 - A sleep notices what the character is still missing as a person, such as a past or people of their own, and offers ideas to choose from. `ooc character fill` does the same at any time.
 - What the character tells you about their own life is kept for good as facts in their file.
+- You say where the story should go, such as a slow love story, a close friendship or your own words. The setup asks, and `ooc character change where our story goes` changes it. On Grok, don't leave it open: the character then tends to stay where they are.
 - `ooc character review` shows how the character stands and what could be better. `ooc character change` changes something about them.
 - `ooc export` asks which parts you want and gives you one file: **Character** (who they are), **Story** (what they know about you, your shared memories and where you are now) and **Settings** (language, narration and the other choices). All three are practically a copy of the project, for a backup or a move. A file with Story is private; the character without the story holds nothing about you. `ooc export character` or `ooc export all` skips the question.
 - After a new version, type `ooc update`. It saves the new `0-rules.md` and `0-sleep.md` over the old ones, if your chat can save into the project, lists what changed since your version, from the [change log](CHANGELOG.md), and changes nothing about the character or you. The instructions stay as they are.
-- **If your project already runs with `instructions.txt`**, keep it; it goes on working. On ChatGPT, do not swap it for the new text while your files are in the project's sources: the new text looks only in the library.
+- **If your project already runs with `instructions.txt`**, keep it; it goes on working. Only on Grok, paste [`instructions-grok.txt`](instructions-grok.txt) over it once, so that the character moves with the story. On ChatGPT, do not swap it for the new text while your files are in the project's sources: the new text looks only in the library.
 - **If your project is older than 0.16.0:** paste the new, short `instructions.txt` over the old ones, one last time. Then open a new chat and type `ooc update`.
 - **If the chat cannot download the update**, as can happen on ChatGPT, it asks for [`0-setup.md`](https://github.com/Beyond-Roleplay-Project/bronze/blob/main/0-setup.md): download it and attach it to the chat.
 - To use an export, paste the instructions for your AI into a new project, say hello and choose the import, or attach the exported file to the first message. The setup asks only about the parts that are missing. Files from older versions work too.
